@@ -1,8 +1,12 @@
 import asyncio
 from deepmcpagent import MCPClient
+from dotenv import load_dotenv
 
-# Hugging Face token
-HF_TOKEN = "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"
+# Load environment variables
+load_dotenv()
+
+# Get Hugging Face token from environment variables
+HF_TOKEN = os.getenv("HF_TOKEN")
 
 async def list_tools():
     # Configure MCP client

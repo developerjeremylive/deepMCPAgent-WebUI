@@ -40,12 +40,12 @@ with st.sidebar:
     st.header("Hugging Face Configuration")
     
     # Hugging Face API Token Section
-    use_system_token = st.checkbox("Use system token from .env", value=os.getenv("HUGGINGFACEHUB_API_TOKEN") is not None)
+    use_system_token = st.checkbox("Use system token from .env", value=os.getenv("HF_TOKEN") is not None)
     
     if use_system_token:
-        hf_token = os.getenv("HF_API_TOKEN")
+        hf_token = os.getenv("HF_TOKEN")
         if not hf_token:
-            st.warning("HF_API_TOKEN not found in .env file")
+            st.warning("HF_TOKEN not found in .env file")
             st.stop()
     else:
         hf_token = st.text_input("Hugging Face Token", type="password", 
@@ -78,7 +78,6 @@ with st.sidebar:
         except Exception as e:
             st.error(f"Error al conectar con Hugging Face: {str(e)}")
     
-    st.header("MCP Servers")
     st.title("🤖 DeepMCPAgent")
     st.markdown("Configure your MCP Agent")
     

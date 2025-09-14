@@ -94,7 +94,7 @@ The chat interface supports advanced media handling through Hugging Face's MCP t
 2. Set up your environment variables in a `.env` file:
    ```env
    OPENAI_API_KEY=your_openai_key
-   HUGGINGFACEHUB_API_TOKEN=your_hf_token
+   HF_TOKEN=your_hf_token
    ```
 
 3. Run the WebUI:
