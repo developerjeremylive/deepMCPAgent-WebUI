@@ -1,0 +1,28 @@
+site_name: DeepMCPAgent
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - content.code.copy
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            docstring_style: google
+            show_source: true
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Getting Started: getting-started.md
+  - Server Specs & Auth: server-specs.md
+  - Model Setup: model-setup.md
+  - CLI: cli.md
+  - Examples: examples.md
+  - API: api.md
+  - Troubleshooting: troubleshooting.md
+  - FAQ: faq.md
+  - Changelog: changelog.md

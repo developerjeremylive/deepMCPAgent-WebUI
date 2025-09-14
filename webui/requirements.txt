@@ -1,0 +1,9 @@
+streamlit>=1.32.0
+streamlit-chat>=0.1.1
+python-dotenv>=1.0.0
+langchain>=0.3.0
+langchain-openai>=0.1.0
+deepmcpagent>=0.3.0
+huggingface-hub>=0.20.0
+requests>=2.31.0
+langgraph>=0.1.0
